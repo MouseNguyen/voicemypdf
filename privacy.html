@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — VoiceMyPDF</title>
+  <style>
+    :root { --canvas: #f5f5f5; --card: #ffffff; --ink: #0c0a09; --body: #4e4e4e; --muted: #777169; --border: #e7e5e4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--canvas); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+    a { color: var(--ink); }
+    .back { display: inline-block; margin-bottom: 24px; text-decoration: none; font-size: 14px; font-weight: 500; color: var(--body); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 36px; }
+    h1 { font-family: Georgia, serif; font-size: 34px; font-weight: 300; margin: 0 0 8px; }
+    .date { font-size: 13px; color: var(--muted); margin-bottom: 28px; }
+    h2 { font-size: 18px; margin: 26px 0 8px; }
+    p, li { font-size: 15px; color: var(--body); }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="./index.html">&larr; VoiceMyPDF Home</a>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="date">Effective Date: December 18, 2026 · Developer: Duc Nguyen</p>
+
+      <p>
+        VoiceMyPDF is designed around strict local-first privacy. Your voice recordings, cloned narrator profiles, imported documents, and synthesized audiobooks never leave your iPhone or iPad.
+      </p>
+
+      <h2>1. Data Collected</h2>
+      <p><strong>None.</strong> VoiceMyPDF does not operate user accounts, cloud servers, analytics SDKs, crash telemetry reporters, or advertising trackers. We do not collect, transmit, sell, or share any personal data.</p>
+
+      <h2>2. Microphone &amp; Voice Cloning Data</h2>
+      <p>
+        Microphone access is requested strictly when you choose to record your own voice inside Voice Studio. Audio recordings and encoded speaker embeddings (<code>.safetensors</code>) remain inside the private app sandbox on your device until you delete them or uninstall the app. VoiceMyPDF requires explicit confirmation of speaker permission before cloning any voice.
+      </p>
+
+      <h2>3. Documents &amp; Generated Audiobooks</h2>
+      <p>
+        PDF, EPUB, DOCX, and TXT files you import, along with your reading bookmarks and saved WAV/M4A exports, are processed on-device and stored locally on your device.
+      </p>
+
+      <h2>4. Optional Language Pack Downloads</h2>
+      <p>
+        The core English speech engine is bundled inside the app for 100% offline use from first launch. Only if you choose to switch to an additional language (French, German, Italian, Spanish, Portuguese, or Dutch) or an unbundled studio voice, the app fetches the public open-weight model files directly from Hugging Face (<code>kyutai/pocket-tts-without-voice-cloning</code>, licensed under CC-BY-4.0) with no login or tracking tokens.
+      </p>
+
+      <h2>5. In-App Purchases</h2>
+      <p>
+        Optional one-time Pro unlock purchases are processed securely by Apple via StoreKit 2. VoiceMyPDF never sees your payment card or Apple Account details.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For privacy questions or support, email <a href="mailto:simplysweetcoffee@gmail.com">simplysweetcoffee@gmail.com</a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
